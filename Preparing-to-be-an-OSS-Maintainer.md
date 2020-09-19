@@ -10,6 +10,18 @@ We hope it helps, and encourages you to try your best.
 
 ---
 
+## TL; DR (If you don't want to read all this stuff we wrote)
+
+We realise that time is a commodity and someone might not want to read this entire document so we tried our best to condense the gist of the advice into the following five bullet points. Essentially, if you want a good start on being a good maintainer:
+1. Get your [community docs](https://docs.github.com/en/github/building-a-strong-community) in order (readme, contributing, code of conduct, license, etc)
+2. Use public tools to describe what the project is and what its goals are.
+3. Use templates wherever possible to guide people (yourself included) to submit good work.
+4. Be clear in the style of communication you like, and your response times.
+5. Moderate your project space for bad actors.
+6. Pace yourself and plan for the future. Don't burn out on something you're not being compensated for.
+
+---
+
 # Why Become A Project Maintainer?
 
 A lot of people think that being a open source project maintainer is the same as being a project _creater_, except you have to review pull requests that aren't your own. This is not true.
@@ -152,10 +164,41 @@ And of course, [Obligatory Github article](https://docs.github.com/en/github/bui
 
 ## Good Communication
 
+Honestly, good communication could be its own 20 page treatise, but we're going to try our best to hit the salient points.
+
+**Remember what you want.**
+
+The goal is to get people to contribute quality work, in a harmonious fashion with the goals of your project.
+
+A few fundamental points that have remained consistent throughout the entirety of the human experience:
+- People who feel disrespected do not give you their best work
+- People who feel belittled to not produce their best work
+- People who feel ignored do produce their best work
+- People who feel harassed do not give their best work
+
+The name of the game when it comes to OSS contributions is empathy and respect. No matter what, if someone is taking the time to try and help with a project, it's best to approach all dialogue from a position of appreciation for what they've done, rather than disdain for what you feel is lacking. A few other tips to consider:
+
+- **Thank people immediately and publicly** - Always thank people for their contributions. Submitted issues, PRs, even taking the time to ask a question. They didn't have to, and even if you can't give them. your full attention yet, people tend to be a lot more patient after receiving acknowledgement of their efforts.
+
+- **Make your communication style clear** - It's probably a good idea to include in your communication docs some statement about your preferred methods of communication, rough time lines for responses, etc. If you check the repo once a day, then maybe you can let people know to expect a response in 24 hrs or less. If you can only find time once a week, that's okay, but let people know that _from the get go_, so they're not stressing out over when and how you'll see their contributions.
+
+- **If you go over your expected response times, apologise and move on** - We're all adults here. A quick apology for tardiness is all you need and lets people know your original time commitment wasn't just a false promise.
+
+- **If you consistent take more time to respond than you say you will in your docs, update those docs** - I'd honestly prefer a maintainer who spoke once a month but I knew that's how they worked than a maintainer who says they'll check in every day and they never do. It's all just expectations.
+
+- **Praise first, then critique** - Whenever possible, highlight what you like about a contribution before you discuss flaws. Notice we said _critique_, not _criticise_. Don't complain at people. Just clarify what you're looking for, note the difference between that and what they provided, and ask if they can make adjustments.
+
+- **Expect friction** - No one is a mind reader. People will try to do their best but they can never know exactly what you want to do in your head. Be as detailed as possible in issues and docs describing exactly what you want. But use common sense. Spending ten minutes writing a good issue for a multi-hour long PR makes sense. Spending two days writing a good issue for a 5 minute PR does not (you could've just done the PR in that time). The whole purpose of this is to make your life easier remember.
+
+- **Protect your integrity** - You **NEVER** have to tolerate disrespect, attacks, or harassment from any contributor and do not hesitate to cut off engagement from anyone who you feel is violating your Code of Conduct. Github has some good resources on [maintaining safety for yourself and your contributors](https://docs.github.com/en/github/building-a-strong-community/maintaining-your-safety-on-github)
+
+- **Remember that you're talking to a person** - It can be hard to practice empathy when all you see is a username and some text but remember that everyone here is just one human trying to do a thing. Being a maintainer is good space to practice patience and understanding, and a plan where you can ask for, and receive understanding as well.
+
 ---
 
 ### Automating Greeting with Continuous workflows
 
+The more we learn about GitHub, the more it continues to impress. Github apparently allows you to create automatic responses for certain actions that happen in your repo, like 
 ## Sustainability
 ## Accountability
 
