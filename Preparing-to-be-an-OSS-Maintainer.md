@@ -192,18 +192,39 @@ The name of the game when it comes to OSS contributions is empathy and respect. 
 
 - **Protect your integrity** - You **NEVER** have to tolerate disrespect, attacks, or harassment from any contributor and do not hesitate to cut off engagement from anyone who you feel is violating your Code of Conduct. Github has some good resources on [maintaining safety for yourself and your contributors](https://docs.github.com/en/github/building-a-strong-community/maintaining-your-safety-on-github)
 
-- **Remember that you're talking to a person** - It can be hard to practice empathy when all you see is a username and some text but remember that everyone here is just one human trying to do a thing. Being a maintainer is good space to practice patience and understanding, and a plan where you can ask for, and receive understanding as well.
+- **Remember that you're talking to another human being** - It can be hard to practice empathy when all you see is a username and some text but remember that everyone here is just one human trying to do a thing. Being a maintainer is good space to practice patience and understanding, and a plan where you can ask for, and receive understanding as well.
 
 ---
 
 ### Automating Greeting with Continuous workflows
 
-The more we learn about GitHub, the more it continues to impress. Github apparently allows you to create automatic responses for certain actions that happen in your repo, like 
-## Sustainability
-## Accountability
+The more we learn about GitHub, the more it continues to impress. Github apparently allows you to create automatic responses for certain actions that happen in your repo, like sending a message whenever someone commits to your repo for the first time. See more details [here](https://docs.github.com/en/actions/managing-workflow-runs).
+
+## How to make your project sustainable
+
+Just to be clear, you should actually try to finish your projects. But life is uncertain, and sometimes it takes a bit more planning than trust trying really really hard to get your work to completion. A few things that can help make sure your efforts don't go to waste:
+
+- **Plan project stages** - Instead going for the long goal immediately, break your project into smaller milestones that last anywhere from a few weeks to a few months at a time. Closer goals are easier to psyche yourself up for and you get to celebrate those wins with collaborators which are also energised by achievements. Utilising sprints like a professional development project might not be a bad thing either.
+
+- **Invite trusted contributors to greater roles of responsibility - Having people you trust handle some decisions so you don't have to put out every fire yourself is huge. If you are doing all the right things as a maintainer, you'll naturally draw amazing contributors and after some time to establish trust, you can reach out as if them if they'd like to do more. Github allows you to make official teams and collaborator spaces that facilitate this.
+
+- **Take breaks. Plan project "vacations"** - There's no reason why your Open Source project can't operate like a paid/traditional project, with scheduled time where you are not working on it. As long as you make it clear in your community docs, you should absolutely take time off projects, especially after long periods of work. Better a two month break than a feverish 2 years of effort then abandoning forever.
+
+- **Allow forks** - Make it easy for people to continue with your work if you're ever forced to stop. Collaboration is what open-source is all about.
+
+---
+
+Wrap up
+
+Hopefully this document helps someone in growing their project community. We will keep updating the resources and style of this and try to keep from getting too outdating.
+
+If you took the time to read it all, thank you. It you think there's anything we can add, or improve upon, please feel free to send us an issue!
+
+---
 
 ## Additional Resources
 - Matthew Rocklin's article on [How to be a good maintainer](https://matthewrocklin.com/blog/2019/05/18/maintainer)
+- A [guide](https://conventionalcomments.org) to making good comments on Issues and PRs
 
 
 
