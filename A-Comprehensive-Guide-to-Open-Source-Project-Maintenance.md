@@ -28,8 +28,6 @@ A lot of people think that being a open source project maintainer is the same as
 
 **Just because your code is available on GitHub, that doesn't mean you've facilitated a space where people can make contributions.**
 
-Choosing to be a maintainer means that you're attempting to be more than just a code jockey bashing keys and hastily debugging, but rather, becoming a _steward_ who is invested in creating a quality developer experience, both for yourself, and the others who choose to interact with you.
-
 Good reasons for becoming a maintainer are the following:
 - You want help on a particular application
 - You have big ideas but they would take too long to come to fruition on your own
@@ -40,6 +38,8 @@ Good reasons for becoming a maintainer are the following:
 - You want your project to *thrive*
 
 #### The ethos of project stewardship
+
+Choosing to be a maintainer means that you're attempting to be more than just a code jockey bashing keys and hastily debugging, but rather, becoming a _steward_ who is invested in creating a quality developer experience, both for yourself, and the others who choose to interact with you.
 
 Choosing to be a maintainer means that you've resolved yourself to the idea that this project would be better served by the contributions of others rather than just you, and you can put your ego at the door.
 
