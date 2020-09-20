@@ -69,6 +69,10 @@ Please be aware that you absolutely do not have to do _everything_ we've noted b
 
 ---
 
+## Doing it once!
+
+If you plan on doing multiple OSS projects, We highly suggest creating all of your efforts in a [repository template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template). That way, you only have to do this setup work **once** and ever time after that, you can simply start your projects off with this template, and have everything ready to do! This associated repo to this project is in and of itself, a repository template. Practicing what we preach!
+
 ## Utilising GitHub Community
 
 The first thing we need to establish with this Open Source Maintainer stuff is that, **you don't have to figure this all out yourself.** In the process of getting this project ready we discovered a ton of resources already baked in the the GitHub platform to help you be a better developer. Foremost among them is [GitHub Community](https://docs.github.com/en/github/building-a-strong-community). Honestly, Github has done a fantastic job of putting this together and it addresses more than we could ever cover by ourselves. The document pulls a significant amount of resources from Github's document of being good repo communities and while the info does focus a lot of the Github platform and API, the concepts are applicable on any public repository platform. They've truly got the experience thought out from top to bottom and it's a must read for anyone planning to host their own application.
