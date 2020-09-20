@@ -196,6 +196,8 @@ The name of the game when it comes to OSS contributions is empathy and respect. 
 
 - **Praise first, then critique** - Whenever possible, highlight what you like about a contribution before you discuss flaws. Notice we said _critique_, not _criticise_. Don't complain at people. Just clarify what you're looking for, note the difference between that and what they provided, and ask if they can make adjustments.
 
+- **FORMATTING FORMATTING FORMATTING** - No one wants to read walls of text. And plain unsettled text is functional, but boring. At the end of the day **Well articulated, concise explanations will beat out fancy styling every time** but also, _good styling never hurts_. Use headers, spacers, line breaks, and other tools liberally. It's probably worth it to peruse the [Github markdown guide](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax#referencing-issues-and-pull-requests) to make your work as presentable as possible. Pretty much every aspect of writing on this platform uses markdown, so it doesn't hurt to know the basics.
+
 - **Expect friction** - No one is a mind reader. People will try to do their best but they can never know exactly what you want to do in your head. Be as detailed as possible in issues and docs describing exactly what you want. But use common sense. Spending ten minutes writing a good issue for a multi-hour long PR makes sense. Spending two days writing a good issue for a 5 minute PR does not (you could've just done the PR in that time). The whole purpose of this is to make your life easier remember.
 
 - **Protect your integrity** - You **NEVER** have to tolerate disrespect, attacks, or harassment from any contributor and do not hesitate to cut off engagement from anyone who you feel is violating your Code of Conduct. Github has some good resources on [maintaining safety for yourself and your contributors](https://docs.github.com/en/github/building-a-strong-community/maintaining-your-safety-on-github)
@@ -207,6 +209,12 @@ The name of the game when it comes to OSS contributions is empathy and respect. 
 ### Automating Greeting with Continuous workflows
 
 The more we learn about GitHub, the more it continues to impress. Github apparently allows you to create automatic responses for certain actions that happen in your repo, like sending a message whenever someone commits to your repo for the first time. See more details [here](https://docs.github.com/en/actions/managing-workflow-runs).
+
+---
+
+## TAGGING
+
+After working on some issues and pull requests, we wanted to create a section here to 
 
 ## How to make your project sustainable
 
@@ -236,3 +244,4 @@ If you took the time to read it all, thank you. It you think there's anything we
 - Steven Mao's repo of [issue templates](https://github.com/stevemao/github-issue-templates/)
 - [Writing a Proper Github Issue](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) by Andy Cochran
 - [How to write issues](https://wiredcraft.com/blog/how-we-write-our-github-issues/) by Quentin Berder
+- [Creating Table of Contents Manually with Github flavoured markdown](https://www.setcorrect.com/portfolio/work11/) by Hillary Fraley
