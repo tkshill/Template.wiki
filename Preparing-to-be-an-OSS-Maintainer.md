@@ -230,7 +230,7 @@ If you took the time to read it all, thank you. It you think there's anything we
 - Matthew Rocklin's article on [How to be a good maintainer](https://matthewrocklin.com/blog/2019/05/18/maintainer)
 - A [guide](https://conventionalcomments.org) to making good comments on Issues and PRs
 - Steven Mao's repo of [issue templates](https://github.com/stevemao/github-issue-templates/)
-- [Writing a Good Pull Request](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) by Andy Cochran
+- [Writing a Proper Github Issue](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) by Andy Cochran
 
 
 
