@@ -30,21 +30,7 @@ A lot of people think that being a open source project maintainer is the same as
 
 Choosing to be a maintainer means that you're attempting to be more than just a code jockey bashing keys and hastily debugging, but rather, becoming a _steward_ who is invested in creating a quality developer experience, both for yourself, and the others who choose to interact with you.
 
-It means that you've resolved yourself to the idea that this project would be better served by the contributions of others rather than just you, and you can put your ego at the door.
-
-It means that you actually make the effort to **help people help you** and provide the smoothest possible experience to get the quality assistance that you desire.
-
-Being a good maintainer means expressing, though your repo environment, your communication, and your demeanour, the concept of  _"Hey, I think this thing I'm doing is cool, and I want to share that with other people"_, as best as you can.
-
-It's also a great way to mentor junior developers looking for knowledge and experience And that process of teaching can then sharpen your own development skills.
-
-Also, pathos aside, **successful coordination of an open source repo is a great way to practice skills that are valuable for anyone in the software development space.** It is 100% a *good look* to be competent manager of an open source project and it's a sign of a mature and competent software architect/project manager.
-
-In a certain way, OSS work can be even more challenging than work in established organisations, because unlike employees, **contributors have no external incentive to work with you other than because they want to**. Getting people who aren't being made to act in a coordinated fashion is always challenging, especially when you have a short window of available time to do it. It's not impossible, but it does require _some_ effort and it's perfectly okay to *not* do it if it will put a strain on your health/relationships.
-
-That being said, if you think you have the time and energy to do it, but are merely trepidatious, the resources below should help alleviate those fears somewhat. Or at the very least, give you more context as to whether or not you can do it.
-
-So just to recap, you should become a maintainer if:
+Good reasons for becoming a maintainer are the following:
 - You want help on a particular application
 - You have big ideas but they would take too long to come to fruition on your own
 - You want to practice project/team management
@@ -52,6 +38,24 @@ So just to recap, you should become a maintainer if:
 - You want to have fun with others
 - You want to mentor and teach new developers
 - You want your project to *thrive*
+
+#### The ethos of project stewardship
+
+Choosing to be a maintainer means that you've resolved yourself to the idea that this project would be better served by the contributions of others rather than just you, and you can put your ego at the door.
+
+It means that you actually make the effort to **help people help you** and provide the smoothest possible experience to get the quality assistance that you desire.
+
+Being a good maintainer means expressing, though your repo environment, your communication, and your demeanour, the concept of  _"Hey, I think this thing I'm doing is cool, and I want to share that with other people"_, as best as you can.
+
+#### The logic of project stewardship
+
+Pathos aside, **successful coordination of an open source repo is a great way to practice skills that are valuable for anyone in the software development space.** It is 100% a *good look* to be competent manager of an open source project and it's a sign of a mature and competent software architect/project manager.
+
+It's also a great way to mentor junior developers looking for knowledge and experience And that process of teaching can then sharpen your own development skills.
+
+In a certain way, OSS work can be even more challenging than work in established organisations, because unlike employees, **contributors have no external incentive to work with you other than because they want to**. Getting people who aren't being made to act in a coordinated fashion is always challenging, especially when you have a short window of available time to do it. It's not impossible, but it does require _some_ effort and it's perfectly okay to *not* do it if it will put a strain on your health/relationships.
+
+That being said, if you think you have the time and energy to do it, but are merely trepidatious, the resources below should help alleviate those fears somewhat. Or at the very least, give you more context as to whether or not you can do it.
 
 If any of that sounds good to you, read on.
 
@@ -173,7 +177,7 @@ The goal is to get people to contribute quality work, in a harmonious fashion wi
 A few fundamental points that have remained consistent throughout the entirety of the human experience:
 - People who feel disrespected do not give you their best work
 - People who feel belittled to not produce their best work
-- People who feel ignored do produce their best work
+- People who feel ignored do not produce their best work
 - People who feel harassed do not give their best work
 
 The name of the game when it comes to OSS contributions is empathy and respect. No matter what, if someone is taking the time to try and help with a project, it's best to approach all dialogue from a position of appreciation for what they've done, rather than disdain for what you feel is lacking. A few other tips to consider:
@@ -206,7 +210,7 @@ Just to be clear, you should actually try to finish your projects. But life is u
 
 - **Plan project stages** - Instead going for the long goal immediately, break your project into smaller milestones that last anywhere from a few weeks to a few months at a time. Closer goals are easier to psyche yourself up for and you get to celebrate those wins with collaborators which are also energised by achievements. Utilising sprints like a professional development project might not be a bad thing either.
 
-- **Invite trusted contributors to greater roles of responsibility - Having people you trust handle some decisions so you don't have to put out every fire yourself is huge. If you are doing all the right things as a maintainer, you'll naturally draw amazing contributors and after some time to establish trust, you can reach out as if them if they'd like to do more. Github allows you to make official teams and collaborator spaces that facilitate this.
+- **Invite trusted contributors to greater roles of responsibility** - Having people you trust handle some decisions so you don't have to put out every fire yourself is huge. If you are doing all the right things as a maintainer, you'll naturally draw amazing contributors and after some time to establish trust, you can reach out as if them if they'd like to do more. Github allows you to make official teams and collaborator spaces that facilitate this.
 
 - **Take breaks. Plan project "vacations"** - There's no reason why your Open Source project can't operate like a paid/traditional project, with scheduled time where you are not working on it. As long as you make it clear in your community docs, you should absolutely take time off projects, especially after long periods of work. Better a two month break than a feverish 2 years of effort then abandoning forever.
 
@@ -214,7 +218,7 @@ Just to be clear, you should actually try to finish your projects. But life is u
 
 ---
 
-Wrap up
+## Wrap up
 
 Hopefully this document helps someone in growing their project community. We will keep updating the resources and style of this and try to keep from getting too outdating.
 
