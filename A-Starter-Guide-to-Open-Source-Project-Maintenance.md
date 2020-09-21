@@ -10,6 +10,26 @@ We hope it helps, and encourages you to try your best.
 
 ---
 
+# Table of Contents
+
+- [Introduction](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#introduction)
+- [Synopsis](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#tl-dr-if-you-dont-want-to-read-all-this-stuff-we-wrote)
+- [Expanded Resources](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#ts-dr-if-you-want-to-read-more-than-what-we-wrote)
+- [Why Become A Project Maintainer](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#why-become-a-project-maintainer)
+- [Getting Started](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#getting-down-to-business)
+- [Github Community](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilising-github-community)
+  - [Readme](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance/_edit#the-readme)
+  - [Contributing](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#contributing)
+  - [Code of Conduct](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#code-of-conduct)
+  - [Issue/PR Templates](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#issue-and-pr-templates)
+  - [Licensing](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#licensing)
+- [Github Projects](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilising-github-projects-or-some-other-project-management-software)
+- [Using a Wiki](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilizing-the-github-wiki)
+- [Communication](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#good-communication)
+- [Tagging](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#tagging)
+- [Sustainability](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#how-to-make-your-project-sustainable)
+- [Additional Resources](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#additional-resources) 
+
 ## TL; DR (If you don't want to read all this stuff we wrote)
 
 We realise that time is a commodity and someone might not want to read this entire document so we tried our best to condense the gist of the advice into the following five bullet points. Essentially, if you want a good start on being a good maintainer:
