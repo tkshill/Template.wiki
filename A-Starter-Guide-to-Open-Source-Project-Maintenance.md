@@ -20,6 +20,10 @@ We realise that time is a commodity and someone might not want to read this enti
 5. Moderate your project space for bad actors.
 6. Pace yourself and plan for the future. Don't burn out on something you're not being compensated for.
 
+## TS; DR (If you want to read **more** than what we wrote)
+
+The internet is a big place. In the course of writing this guide in preparation for hacktoberfest we stumbled upon https://opensource.guide which has more resources than we could ever hope to compile. It would be nice if you read our short wiki of resources but we absolutely recommend you check out that space as well. It seems like a real labour of love and it covers every OSS topic under the sun. 
+
 ---
 
 # Why Become A Project Maintainer?
