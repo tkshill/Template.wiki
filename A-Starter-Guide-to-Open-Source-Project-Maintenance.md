@@ -269,10 +269,11 @@ If you took the time to read it all, thank you. It you think there's anything we
 ---
 
 ## Additional Resources
+- A [guide](https://github.com/needcaffeine/vicvijayakumar.com/blob/master/CONTRIBUTING.md) to great commits by Vic Vijayakumar! 
 - Matthew Rocklin's article on [How to be a good maintainer](https://matthewrocklin.com/blog/2019/05/18/maintainer)
 - A [guide](https://conventionalcomments.org) to making good comments on Issues and PRs
 - Steven Mao's repo of [issue templates](https://github.com/stevemao/github-issue-templates/)
 - [Writing a Proper Github Issue](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) by Andy Cochran
 - [How to write issues](https://wiredcraft.com/blog/how-we-write-our-github-issues/) by Quentin Berder
 - [Creating Table of Contents Manually with Github flavoured markdown](https://www.setcorrect.com/portfolio/work11/) by Hillary Fraley
-- A [guide](https://github.com/needcaffeine/vicvijayakumar.com/blob/master/CONTRIBUTING.md) to great commit 
+
