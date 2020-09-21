@@ -240,9 +240,10 @@ The more we learn about GitHub, the more it continues to impress. Github apparen
 
 After working on some issues and pull requests, we wanted to create a section here to highlight some of the tags we've been using in our project that have provided value to us. There's lots of good resources on tags, but we've found that discovering organically what tags provide value to your organization help as well
 
-In no particular order:
-- `reserved for maintainers` - this tag is great for identifying setup / critical infrastructure work that you only want your core team to be working on
-- `for new devs` - similar to the above, but for targeting people new to code/OSS work. Great during [Hacktoberfest](https://hacktoberfest.digitalocean.com)
+Tag classes, in no particular order:
+- `reserved for maintainers`\`reserved for new devs`\`rated E for everyone` - this set of tags is great for identifying setup who you want working on particular issues in your application
+
+- `No coding required` - really helpful for newbies who might be trepidatious about writing code. Also good for people who want to help but do not have experience in that particular tech stack.
 - Repo Maintenance - for tracking issue that require modifying the repository space, as opposed to the application
 
 ## How to make your project sustainable
@@ -274,3 +275,4 @@ If you took the time to read it all, thank you. It you think there's anything we
 - [Writing a Proper Github Issue](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) by Andy Cochran
 - [How to write issues](https://wiredcraft.com/blog/how-we-write-our-github-issues/) by Quentin Berder
 - [Creating Table of Contents Manually with Github flavoured markdown](https://www.setcorrect.com/portfolio/work11/) by Hillary Fraley
+- A [guide](https://github.com/needcaffeine/vicvijayakumar.com/blob/master/CONTRIBUTING.md) to great commit 
