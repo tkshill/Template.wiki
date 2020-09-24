@@ -39,6 +39,7 @@ We realise that time is a commodity and someone might not want to read this enti
 4. Be clear in the style of communication you like, and your response times.
 5. Moderate your project space for bad actors.
 6. Pace yourself and plan for the future. Don't burn out on something you're not being compensated for.
+7. PLEASE tell your users how to build your app
 
 ## TS; DR (If you want to read **more** than what we wrote)
 
@@ -112,7 +113,7 @@ Lucky for you, many people have recognised this so there's a variety of resource
 - How to people find the other community pages (see below)
 - Contact information
 - Version and License Info
-- *How to get the application working*
+- *HOW TO GET THE APPLICATION WORKING*
 
 Matias Singers has an awesome readme that [has examples of great readmes](https://github.com/matiassingers/awesome-readme) which you can look at for inspiration.
 
