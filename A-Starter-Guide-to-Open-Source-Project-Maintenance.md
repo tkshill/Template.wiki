@@ -276,4 +276,5 @@ If you took the time to read it all, thank you. It you think there's anything we
 - [Writing a Proper Github Issue](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) by Andy Cochran
 - [How to write issues](https://wiredcraft.com/blog/how-we-write-our-github-issues/) by Quentin Berder
 - [Creating Table of Contents Manually with Github flavoured markdown](https://www.setcorrect.com/portfolio/work11/) by Hillary Fraley
+- [Radical Candor for Code Review](https://dev.to/devteam/devdiscuss-s2e5-how-to-harness-radical-candor-in-code-reviews-lin) by [Rina Artstain](https://dev.to/rinaarts)
 
