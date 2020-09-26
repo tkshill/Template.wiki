@@ -31,7 +31,7 @@ We hope it helps, and encourages you to try your best.
 - [Advanced Topics](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#advanced-topics)
  - [CI/CD](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#continuous-integration-continuous-development)
  - [Shields and Badges](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#shields-and-badges)
- -[Advanced Topics](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#advanced-topics)
+ - [Automated Greetings](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#automated-greetings)
 - [Additional Resources](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#additional-resources) 
 
 ## TL; DR (If you don't want to read all this stuff we wrote)
@@ -284,7 +284,7 @@ One fun way of spicing up your project readme is with [badges](https://github.co
 
 ![example shield]https://img.shields.io/badge/preview-some%20parameters%20missing-lightgray
 
-### Automating Greeting with Continuous workflows
+### Automating Greetings
 
 The more we learn about GitHub, the more it continues to impress. Github apparently allows you to create automatic responses for certain actions that happen in your repo, like sending a message whenever someone commits to your repo for the first time. See more details [here](https://docs.github.com/en/actions/managing-workflow-runs).
 
