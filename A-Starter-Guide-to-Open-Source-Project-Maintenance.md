@@ -27,7 +27,11 @@ We hope it helps, and encourages you to try your best.
 - [Using a Wiki](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilizing-the-github-wiki)
 - [How to Communicate Effectively](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#good-communication)
 - [Using Tags](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#tagging)
-- [Making your project](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#how-to-make-your-project-sustainable)
+- [Being Sustainable](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#how-to-make-your-project-sustainable)
+- [Advanced Topics](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#advanced-topics)
+ - [CI/CD](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#continuous-integration-continuous-development)
+ - [Shields and Badges](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#shields-and-badges)
+ -[Advanced Topics](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#advanced-topics)
 - [Additional Resources](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#additional-resources) 
 
 ## TL; DR (If you don't want to read all this stuff we wrote)
@@ -97,8 +101,6 @@ Please be aware that you absolutely do not have to do _everything_ we've noted b
 If you plan on doing multiple OSS projects, We highly suggest creating all of your efforts in a [repository template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template). That way, you only have to do this setup work **once** and ever time after that, you can simply start your projects off with this template, and have everything ready to do! This associated repo to this project is in and of itself, a repository template. Practicing what we preach!
 
 ## Utilising GitHub Community
-
-
 
 The first thing we need to establish with this Open Source Maintainer stuff is that, **you don't have to figure this all out yourself.** In the process of getting this project ready we discovered a ton of resources already baked in the the GitHub platform to help you be a better developer. Foremost among them is [GitHub Community](https://docs.github.com/en/github/building-a-strong-community). Honestly, Github has done a fantastic job of putting this together and it addresses more than we could ever cover by ourselves. The document pulls a significant amount of resources from Github's document of being good repo communities and while the info does focus a lot of the Github platform and API, the concepts are applicable on any public repository platform. They've truly got the experience thought out from top to bottom and it's a must read for anyone planning to host their own application.
 
@@ -231,12 +233,6 @@ The name of the game when it comes to OSS contributions is empathy and respect. 
 
 ---
 
-### Automating Greeting with Continuous workflows
-
-The more we learn about GitHub, the more it continues to impress. Github apparently allows you to create automatic responses for certain actions that happen in your repo, like sending a message whenever someone commits to your repo for the first time. See more details [here](https://docs.github.com/en/actions/managing-workflow-runs).
-
----
-
 ## TAGGING
 
 After working on some issues and pull requests, we wanted to create a section here to highlight some of the tags we've been using in our project that have provided value to us. There's lots of good resources on tags, but we've found that discovering organically what tags provide value to your organization help as well
@@ -261,12 +257,44 @@ Just to be clear, you should actually try to finish your projects. But life is u
 
 ---
 
+## Advanced Topics
+
+In the interest of keeping this updated as we continue to gather new skills and techniques we've added some quick notes about things which are probably not necessary for getting your oss project going, but are skill useful tools for maintaining a successful project.
+
+### Continuous Integration/Continuous Development
+
+Continuous Integration and Continuous Development (commonly referred to as CI/CD) are an important part of any modern software endeavour
+> What Is Continuous Integration (CI)?
+>
+> Continuous Integration is the practice of merging in small code changes frequently - rather than merging in a large change at the end of a development cycle. The goal is to build healthier software by developing and testing in smaller increments.
+>
+> As continuous integration platform supports your development process by automatically building and testing code changes, providing immediate feedback on the success of the change. Travis CI can also automate other parts of your development process by managing deployments and notifications.
+>
+> CI Builds and Automation: Building, Testing, Deploying
+
+> When you run a build, your CI platform clones your GitHub repository into a brand-new virtual environment, and carries out a series of tasks to build and test your code. If one or more of those tasks fail, the build is considered broken. If none of the tasks fail, the build is considered passed and your code can be deployed to a web server or application host.
+
+> CI builds can also automate other parts of your delivery workflow. This means you can have jobs depend on each other with Build Stages, set up notifications, prepare deployments after builds and many other tasks.
+
+If you're using Github, you can set up an integration with [Travis CI](https://travis-ci.com/), a well know CI platform. At the time of writing thing, Travis-CI offers a **FREE TIER** of service if you're working on an open source project. You should definitely not pass this up.
+
+### Shields and badges
+
+One fun way of spicing up your project readme is with [badges](https://github.com/badges/shields) also known as shields. You've probably seen these on some READMEs on the site and they can cover a lot of territory, from providing live development information about your project, to just being a cool method of personalisation. https://shields.io has hundreds of pre-existing shields as well as allows you to create your own!
+
+![example shield]https://img.shields.io/badge/preview-some%20parameters%20missing-lightgray
+
+### Automating Greeting with Continuous workflows
+
+The more we learn about GitHub, the more it continues to impress. Github apparently allows you to create automatic responses for certain actions that happen in your repo, like sending a message whenever someone commits to your repo for the first time. See more details [here](https://docs.github.com/en/actions/managing-workflow-runs).
+
+---
+
 ## Wrap up
 
 Hopefully this document helps someone in growing their project community. We will keep updating the resources and style of this and try to keep from getting too outdating.
 
 If you took the time to read it all, thank you. It you think there's anything we can add, or improve upon, please feel free to send us an issue!
-
 ---
 
 ## Additional Resources
