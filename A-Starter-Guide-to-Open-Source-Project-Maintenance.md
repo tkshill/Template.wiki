@@ -17,17 +17,17 @@ We hope it helps, and encourages you to try your best.
 - [Expanded Resources](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#ts-dr-if-you-want-to-read-more-than-what-we-wrote)
 - [Why Become A Project Maintainer](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#why-become-a-project-maintainer)
 - [Getting Started](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#getting-down-to-business)
-- [Github Community](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilising-github-community)
-  - [Readme](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance/_edit#the-readme)
-  - [Contributing](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#contributing)
-  - [Code of Conduct](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#code-of-conduct)
-  - [Issue/PR Templates](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#issue-and-pr-templates)
-  - [Licensing](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#licensing)
-- [Github Projects](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilising-github-projects-or-some-other-project-management-software)
+- [Using Github Community](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilising-github-community)
+  - [Creating a Good Readme](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance/_edit#the-readme)
+  - [Making a Contributing doc](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#contributing)
+  - [Adding a Code of Conduct](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#code-of-conduct)
+  - [Configuring Issue/PR Templates](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#issue-and-pr-templates)
+  - [Adding a License](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#licensing)
+- [Using Github Projects](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilising-github-projects-or-some-other-project-management-software)
 - [Using a Wiki](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#utilizing-the-github-wiki)
-- [Communication](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#good-communication)
-- [Tagging](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#tagging)
-- [Sustainability](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#how-to-make-your-project-sustainable)
+- [How to Communicate Effectively](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#good-communication)
+- [Using Tags](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#tagging)
+- [Making your project](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#how-to-make-your-project-sustainable)
 - [Additional Resources](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#additional-resources) 
 
 ## TL; DR (If you don't want to read all this stuff we wrote)
@@ -88,8 +88,6 @@ If any of that sounds good to you, read on.
 
 # Getting Down To Business
 
-#### But first, a brief Note
-
 Please be aware that you absolutely do not have to do _everything_ we've noted below before you can start working with others on an open source project. As best as we can, we've tried to order these resources by what we consider (in our very very subjective opinions) to be the the most important documentation first, as well as the order in which we present resources. Where we feel certain aspects deserve higher priority and attention from others, we try to say so. Please let the maintainers know if you encounter any problems in reading, understanding, or following the information provided below.
 
 ---
@@ -100,6 +98,8 @@ If you plan on doing multiple OSS projects, We highly suggest creating all of yo
 
 ## Utilising GitHub Community
 
+
+
 The first thing we need to establish with this Open Source Maintainer stuff is that, **you don't have to figure this all out yourself.** In the process of getting this project ready we discovered a ton of resources already baked in the the GitHub platform to help you be a better developer. Foremost among them is [GitHub Community](https://docs.github.com/en/github/building-a-strong-community). Honestly, Github has done a fantastic job of putting this together and it addresses more than we could ever cover by ourselves. The document pulls a significant amount of resources from Github's document of being good repo communities and while the info does focus a lot of the Github platform and API, the concepts are applicable on any public repository platform. They've truly got the experience thought out from top to bottom and it's a must read for anyone planning to host their own application.
 
 ### The README
@@ -108,12 +108,12 @@ Every good open source repository starts with a good README. Out of every single
 
 Lucky for you, many people have recognised this so there's a variety of resources out there for you to work with.
 
-[Make A Readme](https://www.makeareadme.com) is a great site for getting a great breakdown of what a good readme entails. Key concepts to include are
+[Make A Readme](https://www.makeareadme.com) is a great site for getting a great breakdown of what a good readme entails. Key sections to include are
 - What is your project about
+- *HOW TO GET THE APPLICATION WORKING* 
 - How to people find the other community pages (see below)
 - Contact information
 - Version and License Info
-- *HOW TO GET THE APPLICATION WORKING*
 
 Matias Singers has an awesome readme that [has examples of great readmes](https://github.com/matiassingers/awesome-readme) which you can look at for inspiration.
 
@@ -278,4 +278,5 @@ If you took the time to read it all, thank you. It you think there's anything we
 - [How to write issues](https://wiredcraft.com/blog/how-we-write-our-github-issues/) by Quentin Berder
 - [Creating Table of Contents Manually with Github flavoured markdown](https://www.setcorrect.com/portfolio/work11/) by Hillary Fraley
 - [Radical Candor for Code Review](https://dev.to/devteam/devdiscuss-s2e5-how-to-harness-radical-candor-in-code-reviews-lin) by [Rina Artstain](https://dev.to/rinaarts)
+- [Making Colourful badges for your readme](https://github.com/badges/shields)
 
