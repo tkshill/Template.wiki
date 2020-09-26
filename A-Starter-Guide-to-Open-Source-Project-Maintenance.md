@@ -253,7 +253,7 @@ The name of the game when it comes to OSS contributions is empathy and respect. 
 
 ![labels](https://github.com/tkshill/Template/blob/main/.github/resources/labels.png)
 
-After working on some issues and pull requests, we wanted to create a section here to highlight some of the tags we've been using in our project that have provided value to us. There's lots of good resources on tags, but we've found that discovering organically what tags provide value to your organization help as well
+After working on some issues and pull requests, we wanted to create a section here to highlight some of the tags we've been using in our project that have provided value to us. There's lots of good resources on tags, but we've found that discovering organically what tags provide value to your organization help as well. A key resource was [this article](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63) by Dave Lunny. All credits to him for suggesting some great techniques.
 
 Good Label types, in no particular order:
 - `Type: {value}` - This is great way to organise issues and PRs. Talks about the kind of issue being made. We generally use 4 types of issues, `Documentation`, `Bug`, `Enhancement`, and `Question`.
