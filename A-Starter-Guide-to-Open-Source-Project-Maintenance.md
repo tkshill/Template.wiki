@@ -47,6 +47,8 @@ We realise that time is a commodity and someone might not want to read this enti
 
 ## TS; DR (If you want to read **more** than what we wrote)
 
+![opensource dot guide site](https://github.com/tkshill/Template/blob/main/.github/resources/open_source_guide.png)
+
 The internet is a big place. In the course of writing this guide in preparation for hacktoberfest we stumbled upon https://opensource.guide which has more resources than we could ever hope to compile. It would be nice if you read our short wiki of resources but we absolutely recommend you check out that space as well. It seems like a real labour of love and it covers every OSS topic under the sun. 
 
 ---
@@ -102,9 +104,17 @@ If you plan on doing multiple OSS projects, We highly suggest creating all of yo
 
 ## Utilising GitHub Community
 
+![GitHub Community](https://github.com/tkshill/Template/blob/main/.github/resources/community_docs.png)
+
 The first thing we need to establish with this Open Source Maintainer stuff is that, **you don't have to figure this all out yourself.** In the process of getting this project ready we discovered a ton of resources already baked in the the GitHub platform to help you be a better developer. Foremost among them is [GitHub Community](https://docs.github.com/en/github/building-a-strong-community). Honestly, Github has done a fantastic job of putting this together and it addresses more than we could ever cover by ourselves. The document pulls a significant amount of resources from Github's document of being good repo communities and while the info does focus a lot of the Github platform and API, the concepts are applicable on any public repository platform. They've truly got the experience thought out from top to bottom and it's a must read for anyone planning to host their own application.
 
 ### The README
+
+---
+
+![readme example](https://github.com/tkshill/Template/blob/main/.github/resources/readme_example.png)
+
+---
 
 Every good open source repository starts with a good README. Out of every single file in your repo, the README is the one that 99% of viewers (and potential contributors will interact with first, and you can basically treat it like the front page of your application. If there's a single thing to do that can bring the best bang for your buck in terms of getting and keeping contributors, it's making a well crafted README. Many projects choose to forgo keeping separate community documents entirely and just keep all the project info in the README, which if organised well enough, can also be perfectly effective.
 
@@ -153,6 +163,8 @@ Obligatory [Github article about support files](https://docs.github.com/en/githu
 
 ### Issue and PR templates
 
+![templates example](https://github.com/tkshill/Template/blob/main/.github/resources/issue_templates.png)
+
 At the end of day, after you've done all this prep work, moving your project forward in a sustainable way is going to involve the creation of [Issues](https://docs.github.com/en/github/getting-started-with-github/github-glossary#issue) and [Pull Requests](https://docs.github.com/en/github/getting-started-with-github/github-glossary#pull-request), both by yourself and your contributors.
 
 There lots of great resources on writing good issues like [this article by Andy Cochran](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) and on writing good pull requests (see [this article](https://www.freecodecamp.org/news/how-to-write-a-pull-request-description/) by Sajal Sharma) and its perfectly fine to create articles like this on your *contributing.md* file, or link to them.
@@ -177,6 +189,8 @@ That covers the key things we wanted to highlight from the GitHub Community init
 
 ## Utilising Github Projects (Or some other project management software)
 
+![projects example](https://github.com/tkshill/Template/blob/main/.github/resources/projects.png)
+
 If you're trying to treat your OSS project more like a professional software project, a great way to start is the introduction of Github Projects. It's a quick and easy way to create a [kanban board](https://en.wikipedia.org/wiki/Kanban_board) where you can track ideas, tasks, goals, and work progress as your application progresses.
 
 Github currently let's you even do [automation](https://docs.github.com/en/github/managing-your-work-on-github/about-automation-for-project-boards) with your project boards so Issues and Pull Requests get automatically added as tasks to be accomplished. This is great for avoiding work duplication. It's also just a great place to dump thoughts and ideas that you want to use to plan later.
@@ -184,6 +198,8 @@ Github currently let's you even do [automation](https://docs.github.com/en/githu
 ---
 
 ## Utilizing the Github Wiki
+
+![Github Wiki](https://github.com/tkshill/Template/blob/main/.github/resources/wiki.png)
 
 Okay, now this is getting way too meta. But seriously, a wiki is a great place to store project documentation and you literally get it for free with your repo. It's especially useful if your project has a public API that you want people to utilise. Good use cases for your wiki could be:
 - Creating documentation for your APIs
@@ -233,15 +249,18 @@ The name of the game when it comes to OSS contributions is empathy and respect. 
 
 ---
 
-## TAGGING
+## Labels
+
+![labels](https://github.com/tkshill/Template/blob/main/.github/resources/labels.png)
 
 After working on some issues and pull requests, we wanted to create a section here to highlight some of the tags we've been using in our project that have provided value to us. There's lots of good resources on tags, but we've found that discovering organically what tags provide value to your organization help as well
 
-Tag classes, in no particular order:
+Good Label types, in no particular order:
+- `Type: {value}` - This is great way to organise issues and PRs. Talks about the kind of issue being made. We generally use 4 types of issues, `Documentation`, `Bug`, `Enhancement`, and `Question`.
+- `Status: {value}` - This is a great way to signify the _stage_ of the process an issue or PR is it. An especially useful one for us is `Status: Assigned` which lets people know an issue is being worked on by someone else.
 - `reserved for maintainers`\`reserved for new devs`\`rated E for everyone` - this set of tags is great for identifying setup who you want working on particular issues in your application
-
 - `No coding required` - really helpful for newbies who might be trepidatious about writing code. Also good for people who want to help but do not have experience in that particular tech stack.
-- Repo Maintenance - for tracking issue that require modifying the repository space, as opposed to the application
+- `Repo Maintenance` - for tracking issue that require modifying the repository space, as opposed to the application
 
 ## How to make your project sustainable
 
@@ -279,6 +298,8 @@ Continuous Integration and Continuous Development (commonly referred to as CI/CD
 If you're using Github, you can set up an integration with [Travis CI](https://travis-ci.com/), a well know CI platform. At the time of writing thing, Travis-CI offers a **FREE TIER** of service if you're working on an open source project. You should definitely not pass this up.
 
 ### Shields and badges
+
+![shields and badges](https://github.com/tkshill/Template/blob/main/.github/resources/shields_and_badges.png)
 
 One fun way of spicing up your project readme is with [badges](https://github.com/badges/shields) also known as shields. You've probably seen these on some READMEs on the site and they can cover a lot of territory, from providing live development information about your project, to just being a cool method of personalisation. https://shields.io has hundreds of pre-existing shields as well as allows you to create your own!
 
