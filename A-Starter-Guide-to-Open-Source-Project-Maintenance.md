@@ -29,9 +29,9 @@ We hope it helps, and encourages you to try your best.
 - [Using Tags](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#tagging)
 - [Being Sustainable](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#how-to-make-your-project-sustainable)
 - [Advanced Topics](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#advanced-topics)
- - [CI/CD](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#continuous-integration-continuous-development)
- - [Shields and Badges](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#shields-and-badges)
- - [Automated Greetings](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#automated-greetings)
+  - [CI/CD](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#continuous-integration-continuous-development)
+  - [Shields and Badges](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#shields-and-badges)
+  - [Automating Greetings](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#automated-greetings)
 - [Additional Resources](https://github.com/tkshill/Template/wiki/A-Starter-Guide-to-Open-Source-Project-Maintenance#additional-resources) 
 
 ## TL; DR (If you don't want to read all this stuff we wrote)
