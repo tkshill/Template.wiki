@@ -328,4 +328,5 @@ If you took the time to read it all, thank you. It you think there's anything we
 - [Creating Table of Contents Manually with Github flavoured markdown](https://www.setcorrect.com/portfolio/work11/) by Hillary Fraley
 - [Radical Candor for Code Review](https://dev.to/devteam/devdiscuss-s2e5-how-to-harness-radical-candor-in-code-reviews-lin) by [Rina Artstain](https://dev.to/rinaarts)
 - [Making Colourful badges for your readme](https://github.com/badges/shields)
+- [This Repo](https://github.com/msandfor/10-Easy-Steps#follow-some-mentors) for getting started in open source
 
