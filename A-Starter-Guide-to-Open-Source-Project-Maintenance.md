@@ -303,7 +303,7 @@ If you're using Github, you can set up an integration with [Travis CI](https://t
 
 One fun way of spicing up your project readme is with [badges](https://github.com/badges/shields) also known as shields. You've probably seen these on some READMEs on the site and they can cover a lot of territory, from providing live development information about your project, to just being a cool method of personalisation. https://shields.io has hundreds of pre-existing shields as well as allows you to create your own!
 
-![example shield]https://img.shields.io/badge/preview-some%20parameters%20missing-lightgray
+![example shield](https://img.shields.io/badge/preview-some%20parameters%20missing-lightgray)
 
 ### Automating Greetings
 
